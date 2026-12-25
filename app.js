@@ -1,5 +1,5 @@
 // Сюди встав посилання на свій Google Apps Script (закінчується на /exec)
-const SCRIPT_URL="";
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwwj6kmshsHbcWDBZvi3eYVQLJsBBn-4W0WoISaw-BXM8C8Zyg-oTFwEUwD5wf4TKezkg/exec";
 const PHONE="+380636395928";
 const S=[
 ["Такелажні роботи","Сейфи, верстати, піаніно та інше важке обладнання.","підняти сейф на 3 поверх без ліфта"],
