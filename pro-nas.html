@@ -1,6 +1,11 @@
 <!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Про нас — GRUZ WEB</title><meta name="description" content="Про GRUZ WEB та фото й відео виконаних робіт у Харкові."><meta property="og:title" content="Про нас — GRUZ WEB"><meta property="og:description" content="Про GRUZ WEB та фото й відео виконаних робіт у Харкові."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c9a45c'/%3E%3C/svg%3E"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><style>#works img,#works video{display:block;width:100%;height:280px;object-fit:cover;background:#1a1a1c;border:1px solid #3a362c;border-radius:4px}</style></head><body class="c"><header><b>GRUZ WEB</b><a href="index.html">Головна</a><a href="poslugy.html">Послуги</a><a href="avtopark.html">Автопарк</a><a href="pro-nas.html" class=on>Про нас</a><a href="zayavka.html">Заявка</a></header><div class="contacts"><a href="tel:+380636395928">+380 63 639 59 28</a><a href="https://t.me/GRUZZWEB">Telegram</a></div><main><section class="page">
 <h2>Про нас</h2>
-<div class="card"><p><b>GRUZ WEB</b> — це вантажники, такелажні роботи, демонтажні роботи та машини в Харкові й області. Коли треба щось важке підняти, перевезти, розібрати чи вивезти, не потрібно шукати людей окремо, а машину окремо. Ви телефонуєте нам, пояснюєте завдання, а ми беремося до справи.</p><p>Ми не любимо довгих розмов і порожніх обіцянок. Любимо, коли все зрозуміло: що робимо, коли приїжджаємо і скільки це коштує. Тому спочатку уточнюємо деталі, погоджуємо вартість, а потім працюємо.</p></div>
+<div class="card"><p><b>GRUZ WEB</b> — це вантажники, такелажні роботи, демонтажні роботи та машини в Харкові й області. Коли треба щось важке підняти, перевезти, розібрати чи вивезти, не потрібно шукати людей окремо, а машину окремо. Ви телефонуєте нам, пояснюєте завдання, а ми беремося до справи.</p></div>
+<h2>Наші роботи</h2>
+<p id="empty">Фото та відео скоро з’являться.</p>
+<div class="grid" id="works"></div>
+<h2>Як ми ставимося до роботи</h2>
+<div class="card"><p>Ми не любимо довгих розмов і порожніх обіцянок. Любимо, коли все зрозуміло: що робимо, коли приїжджаємо і скільки це коштує. Тому спочатку уточнюємо деталі, погоджуємо вартість, а потім працюємо.</p></div>
 <h2>Що ми робимо</h2>
 <div class="grid"><div class="card"><h3>Такелажні роботи</h3><p>Сейфи, піаніно, верстати та інше важке обладнання. Тут мало просто сили: треба продумати маршрут, заміряти проходи й правильно взятися.</p></div><div class="card"><h3>Демонтажні роботи</h3><p>Перегородки, плитка, підлоги, старі меблі та конструкції. Звільняємо місце під ремонт.</p></div><div class="card"><h3>Підйом матеріалів</h3><p>Суміші, гіпсокартон, цегла. Є ліфт чи нема, матеріали мають бути на вашому поверсі, а спина у вас ціла.</p></div><div class="card"><h3>Квартирні переїзди</h3><p>Розбираємо меблі, пакуємо, виносимо, веземо та заносимо на нове місце.</p></div><div class="card"><h3>Офісні переїзди</h3><p>Столи, техніка, архіви. Плануємо так, щоб ви якнайшвидше повернулися до роботи.</p></div><div class="card"><h3>Вивезення сміття</h3><p>Будівельне та побутове сміття: навантажимо й вивеземо, щоб не лежало під під’їздом.</p></div></div>
 <h2>Наш підхід</h2>
@@ -8,9 +13,6 @@
 <h2>Кому ми допомагаємо</h2>
 <div class="grid"><div class="card"><h3>Тим, хто переїжджає</h3><p>Квартира, будинок, гараж чи одна велика шафа.</p></div><div class="card"><h3>Тим, хто робить ремонт</h3><p>Демонтаж, підйом матеріалів і вивезення сміття.</p></div><div class="card"><h3>Бізнесу</h3><p>Офіси, склади, магазини та обладнання.</p></div></div>
 <div class="card"><h3>Є завдання?</h3><p>Зателефонуйте або залиште заявку. Опишіть, що треба зробити, а решту обговоримо.</p><a class="btn" href="tel:+380636395928">Подзвонити</a> <a class="btn" href="zayavka.html">Залишити заявку</a></div>
-<h2>Наші роботи</h2>
-<p id="empty">Фото та відео скоро з’являться.</p>
-<div class="grid" id="works"></div>
 </section></main><script src="app.js" defer></script><script>
 // Усі фото та відео з папки roboty з’являються тут самі
 fetch("https://api.github.com/repos/bytovskij02-droid/gruz-web/contents/roboty")
