@@ -56,4 +56,4 @@ document.querySelectorAll(".shot img").forEach(i=>{
 });
 
 // кругла кнопка дзвінка, завжди на екрані
-document.body.insertAdjacentHTML("beforeend",`<a href="tel:${PHONE}" aria-label="${L("Подзвонити","Позвонить")}" style="position:fixed;right:16px;bottom:88px;z-index:20;width:60px;height:60px;border-radius:50%;background:#c2410c;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 4px 14px #0008">📞</a>`);
+document.body.insertAdjacentHTML("beforeend",`<a href="tel:${PHONE}" aria-label="${L("Подзвонити","Позвонить")}" style="position:fixed;right:16px;bottom:88px;z-index:20;width:60px;height:60px;border-radius:50%;background:#c9a45c;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 4px 14px #0008">📞</a>`);
